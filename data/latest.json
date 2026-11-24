@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T16:04:47+00:00",
+  "updated": "2026-11-24T15:56:57+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -113,6 +113,26 @@
       }
     },
     {
+      "id": "https://www.asb.sk/stavebnictvo/inzinierske-stavby/poloniny-trail-moderna-cyklisticka-infrastruktura-ako-impulz-pre-rozvoj-regionu",
+      "tag": "Urbanizmus",
+      "title": "Poloniny Trail: moderná cyklistická infraštruktúra ako impulz pre rozvoj regiónu",
+      "summary": "V čase, keď sa udržateľná mobilita a podpora aktívneho cestovného ruchu stávajú neoddeliteľnou súčasťou regionálneho rozvoja, získava kvalitná cyklistická infraštruktúra čoraz väčší význam. Projekt Poloniny Trail, lokalizovaný v jedinečnom prírodnom prostredí Národného parku Poloniny a jeho priľahlého územia, predstavuje príklad moderného prístupu k prepájaniu dopravy, cestovného ruchu a ochrany prírodných hodnôt.",
+      "source": "ASB",
+      "url": "https://www.asb.sk/stavebnictvo/inzinierske-stavby/poloniny-trail-moderna-cyklisticka-infrastruktura-ako-impulz-pre-rozvoj-regionu",
+      "date": "2026-11-24T15:01:30+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/10/02-1-840x560.jpg",
+      "topic": "Bikepacking",
+      "relevance": 89,
+      "read_minutes_excerpt": 1,
+      "why_read": "Môže pomôcť pri príprave výjazdu, tréningu alebo výbavy.",
+      "learning": {
+        "excerpt_highlight": "V čase, keď sa udržateľná mobilita a podpora aktívneho cestovného ruchu stávajú neoddeliteľnou súčasťou regionálneho rozvoja, získava kvalitná cyklistická infraštruktúra čoraz väčší význam.",
+        "question": "Ako by tento poznatok ovplyvnil tvoje plánovanie trasy alebo výbavy?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
       "id": "https://www.asb.sk/aktualne/karol-sebo-revitalizacia-brownfieldu-da-cukrovaru-celomestsky-charakter",
       "tag": "Urbanizmus",
       "title": "Karol Šebo: Revitalizácia brownfieldu dá Cukrovaru celomestský charakter",
@@ -189,6 +209,26 @@
       "learning": {
         "excerpt_highlight": "V posledných rokoch sa aj vďaka klimatickým zmenám veľa hovorí o kvalite verejných priestorov.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
+      "id": "https://vedanadosah.cvtisr.sk/priroda/vesmir/slovaci-upravuju-technologiu-pre-manipulaciu-s-vesmirnym-odpadom-v-kozme-mame-asi-milion-malych-ulomkov-zo-starych-satelitov/",
+      "tag": "Veda",
+      "title": "Slováci upravujú technológiu pre manipuláciu s vesmírnym odpadom: v kozme máme asi milión malých úlomkov zo starých satelitov",
+      "summary": "Technológia je založená na kapacitnom priváraní svorníkov, ktoré sa zatiaľ využíva bežne v priemysle. Vedci zo Slovenskej akadémie vied by chceli túto technológiu použiť vo vesmíre.",
+      "source": "Veda na dosah",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/vesmir/slovaci-upravuju-technologiu-pre-manipulaciu-s-vesmirnym-odpadom-v-kozme-mame-asi-milion-malych-ulomkov-zo-starych-satelitov/",
+      "date": "2026-11-24T04:55:41+00:00",
+      "type": "rss",
+      "image": "",
+      "topic": "Veda",
+      "relevance": 87,
+      "read_minutes_excerpt": 1,
+      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
+      "learning": {
+        "excerpt_highlight": "Technológia je založená na kapacitnom priváraní svorníkov, ktoré sa zatiaľ využíva bežne v priemysle.",
+        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
     },
@@ -439,26 +479,6 @@
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
         "excerpt_highlight": "O počítačoch a technológiách v období socializmu a po páde režimu sme sa rozprávali s informatikom Pavlom Horváthom.",
-        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://vedanadosah.cvtisr.sk/ludia/historia-a-archeologia/eva-veselovska-pri-vyskume-stredovekej-hudby-sa-veda-a-umenie-stretavaju-prirodzene/",
-      "tag": "Veda",
-      "title": "Eva Veselovská: Pri výskume stredovekej hudby sa veda a umenie stretávajú prirodzene",
-      "summary": "Laureátka Ceny za vedu a techniku v kategórii Osobnosť vedy a techniky v rozhovore približuje fascinujúci svet stredovekých hudobných kódexov, prácu hudobnej detektívky a prepojenie prísnej vedy s umením.",
-      "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/ludia/historia-a-archeologia/eva-veselovska-pri-vyskume-stredovekej-hudby-sa-veda-a-umenie-stretavaju-prirodzene/",
-      "date": "2026-11-23T09:55:29+00:00",
-      "type": "rss",
-      "image": "",
-      "topic": "Veda",
-      "relevance": 60,
-      "read_minutes_excerpt": 1,
-      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
-      "learning": {
-        "excerpt_highlight": "Laureátka Ceny za vedu a techniku v kategórii Osobnosť vedy a techniky v rozhovore približuje fascinujúci svet stredovekých hudobných kódexov, prácu hudobnej detektívky a prepojenie prísnej vedy s umením.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
