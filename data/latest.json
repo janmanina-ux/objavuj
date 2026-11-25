@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T15:56:57+00:00",
+  "updated": "2026-11-25T15:42:49+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -68,6 +68,26 @@
       "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
       "learning": {
         "excerpt_highlight": "Nedostatok parkovacích miest a kvalitných športovísk patrí medzi časté problémy slovenských sídlisk.",
+        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
+      "id": "https://www.asb.sk/architektura/urbanizmus/kosicke-sidlisko-dargovskych-hrdinov-moze-ziskat-netradicny-park",
+      "tag": "Urbanizmus",
+      "title": "Keď sa svah stane súčasťou hry. Košické sídlisko Dargovských hrdinov môže získať netradičný park",
+      "summary": "Svahovitý terén býva pri navrhovaní verejných priestorov často výzvou. V prípade košickej Jaltskej ulice sa však stal hlavným východiskom architektonického konceptu. Výsledkom je herný park, ktorý prináša netradičné možnosti hry, pohybu aj oddychu.",
+      "source": "ASB",
+      "url": "https://www.asb.sk/architektura/urbanizmus/kosicke-sidlisko-dargovskych-hrdinov-moze-ziskat-netradicny-park",
+      "date": "2026-11-25T14:20:46+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/11/Untitled-Design-5-840x560.jpg",
+      "topic": "Urbanizmus",
+      "relevance": 98,
+      "read_minutes_excerpt": 1,
+      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
+      "learning": {
+        "excerpt_highlight": "Svahovitý terén býva pri navrhovaní verejných priestorov často výzvou.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
@@ -188,26 +208,6 @@
       "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
       "learning": {
         "excerpt_highlight": "Trenčín má nový verejný priestor nad Váhom.",
-        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://www.asb.sk/development/anketa-verejny-priestor-neexistuje-izolovane",
-      "tag": "Urbanizmus",
-      "title": "Anketa: Verejný priestor neexistuje izolovane",
-      "summary": "V posledných rokoch sa aj vďaka klimatickým zmenám veľa hovorí o kvalite verejných priestorov. Developeri nemajú založené ruky, prinášajú svoje návrhy do nových štvrtí a samospráva má vlastné predstavy. Dobrý návrh vzniká v diskusii oboch strán.",
-      "source": "ASB",
-      "url": "https://www.asb.sk/development/anketa-verejny-priestor-neexistuje-izolovane",
-      "date": "2026-10-30T07:00:10+00:00",
-      "type": "rss",
-      "image": "https://www.asb.sk/wp-content/uploads/2026/10/bratislava-3-840x560.jpg",
-      "topic": "Urbanizmus",
-      "relevance": 89,
-      "read_minutes_excerpt": 1,
-      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
-      "learning": {
-        "excerpt_highlight": "V posledných rokoch sa aj vďaka klimatickým zmenám veľa hovorí o kvalite verejných priestorov.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
@@ -464,13 +464,13 @@
       }
     },
     {
-      "id": "https://vedanadosah.cvtisr.sk/technika/profesor-pavol-horvath-o-technologiach-vo-vede-a-vyskume-pred-rokom-a-po-roku-1989/",
+      "id": "https://vedanadosah.cvtisr.sk/priroda/fyzika/laureatka-eset-science-award-iveta-waczulikova-mladych-ludi-fascinuje-prepojenie-mediciny-a-fyziky/",
       "tag": "Veda",
-      "title": "Profesor Pavol Horváth o technológiách vo vede a výskume pred rokom a po roku 1989",
-      "summary": "O počítačoch a technológiách v období socializmu a po páde režimu sme sa rozprávali s informatikom Pavlom Horváthom.",
+      "title": "Laureátka ESET Science Award Iveta Waczulíková: Mladých ľudí fascinuje prepojenie medicíny a fyziky",
+      "summary": "Profesorka Iveta Waczulíková si tento rok prevzala ocenenie ESET Science Award 2026 v kategórii Výnimočná osobnosť vysokoškolského vzdelávania.",
       "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/technika/profesor-pavol-horvath-o-technologiach-vo-vede-a-vyskume-pred-rokom-a-po-roku-1989/",
-      "date": "2026-11-23T13:55:51+00:00",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/fyzika/laureatka-eset-science-award-iveta-waczulikova-mladych-ludi-fascinuje-prepojenie-mediciny-a-fyziky/",
+      "date": "2026-11-25T13:55:46+00:00",
       "type": "rss",
       "image": "",
       "topic": "Veda",
@@ -478,7 +478,7 @@
       "read_minutes_excerpt": 1,
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
-        "excerpt_highlight": "O počítačoch a technológiách v období socializmu a po páde režimu sme sa rozprávali s informatikom Pavlom Horváthom.",
+        "excerpt_highlight": "Profesorka Iveta Waczulíková si tento rok prevzala ocenenie ESET Science Award 2026 v kategórii Výnimočná osobnosť vysokoškolského vzdelávania.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
