@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T15:23:46+00:00",
+  "updated": "2026-11-27T15:11:30+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -464,13 +464,13 @@
       }
     },
     {
-      "id": "https://vedanadosah.cvtisr.sk/priroda/biologia/su-osipane-rovnako-inteligentne-ako-psy-vyskumy-mapuju-ich-mysel-a-emocie/",
+      "id": "https://vedanadosah.cvtisr.sk/priroda/vesmir/tomas-balog-zo-space-scavengers-ucast-na-misii-k-asteroidu-apophis-je-prilezitost-pre-slovenske-firmy-aj-slovensky-vesmirny-sektor/",
       "tag": "Veda",
-      "title": "Sú ošípané rovnako inteligentné ako psy? Výskumy mapujú ich myseľ a emócie",
-      "summary": "Ošípané patria k bystrým a spoločenským tvorom, ktoré si dokážu vytvoriť silné puto k človeku podobne ako psy. Výskumy ukazujú, že majú výbornú pamäť, vnímajú emócie v ľudskom hlase a pri riešení problémov používajú vlastnú, pozoruhodnú logiku.",
+      "title": "Tomáš Balog zo Space scAvengers: Účasť na misii k asteroidu Apophis je príležitosť pre slovenské firmy aj slovenský vesmírny sektor",
+      "summary": "Slovenské spoločnosti Space scAvengers a Astros Solutions budú spolupracovať na misii RAMSES Európskej vesmírnej agentúry.",
       "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/priroda/biologia/su-osipane-rovnako-inteligentne-ako-psy-vyskumy-mapuju-ich-mysel-a-emocie/",
-      "date": "2026-11-26T04:55:58+00:00",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/vesmir/tomas-balog-zo-space-scavengers-ucast-na-misii-k-asteroidu-apophis-je-prilezitost-pre-slovenske-firmy-aj-slovensky-vesmirny-sektor/",
+      "date": "2026-11-27T11:55:54+00:00",
       "type": "rss",
       "image": "",
       "topic": "Veda",
@@ -478,7 +478,7 @@
       "read_minutes_excerpt": 1,
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
-        "excerpt_highlight": "Ošípané patria k bystrým a spoločenským tvorom, ktoré si dokážu vytvoriť silné puto k človeku podobne ako psy.",
+        "excerpt_highlight": "Slovenské spoločnosti Space scAvengers a Astros Solutions budú spolupracovať na misii RAMSES Európskej vesmírnej agentúry.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
