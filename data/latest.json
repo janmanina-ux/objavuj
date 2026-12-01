@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:00:32+00:00",
+  "updated": "2026-12-01T23:57:27+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -464,13 +464,13 @@
       }
     },
     {
-      "id": "https://vedanadosah.cvtisr.sk/priroda/vesmir/tomas-balog-zo-space-scavengers-ucast-na-misii-k-asteroidu-apophis-je-prilezitost-pre-slovenske-firmy-aj-slovensky-vesmirny-sektor/",
+      "id": "https://vedanadosah.cvtisr.sk/ine/co-najdete-v-quarku-12-2026/",
       "tag": "Veda",
-      "title": "Tomáš Balog zo Space scAvengers: Účasť na misii k asteroidu Apophis je príležitosť pre slovenské firmy aj slovenský vesmírny sektor",
-      "summary": "Slovenské spoločnosti Space scAvengers a Astros Solutions budú spolupracovať na misii RAMSES Európskej vesmírnej agentúry.",
+      "title": "Čo nájdete v Quarku 12/2026",
+      "summary": "Sme spôsob, akým vesmír poznáva sám seba. Keby sme boli vo vesmíre sami, bolo by to nehorázne plytvanie priestorom. Mimoriadne tvrdenia vyžadujú mimoriadne dôkazy. Možno poznáte niektoré z výrokov Carla Sagana. O tom, ako sa z rešpektovaného planetárneho astronóma stal svetoznámy popularizátor vedy, ktorého odkaz pretrváva aj tridsať rokov po jeho predčasnom odchode, sa dočítate v hlavnej téme decembrového čísla magazínu Quark",
       "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/priroda/vesmir/tomas-balog-zo-space-scavengers-ucast-na-misii-k-asteroidu-apophis-je-prilezitost-pre-slovenske-firmy-aj-slovensky-vesmirny-sektor/",
-      "date": "2026-11-27T11:55:54+00:00",
+      "url": "https://vedanadosah.cvtisr.sk/ine/co-najdete-v-quarku-12-2026/",
+      "date": "2026-12-01T04:55:28+00:00",
       "type": "rss",
       "image": "",
       "topic": "Veda",
@@ -478,7 +478,7 @@
       "read_minutes_excerpt": 1,
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
-        "excerpt_highlight": "Slovenské spoločnosti Space scAvengers a Astros Solutions budú spolupracovať na misii RAMSES Európskej vesmírnej agentúry.",
+        "excerpt_highlight": "Sme spôsob, akým vesmír poznáva sám seba.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
