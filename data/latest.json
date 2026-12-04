@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:08:12+00:00",
+  "updated": "2026-12-04T06:00:24+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -464,13 +464,13 @@
       }
     },
     {
-      "id": "https://vedanadosah.cvtisr.sk/ine/co-najdete-v-quarku-12-2026/",
+      "id": "https://vedanadosah.cvtisr.sk/ine/slovenske-talenty-medzi-svetovou-spickou-51-medaili-historicke-zlato-z-matematiky-aj-prve-medaily-v-umelej-inteligencii/",
       "tag": "Veda",
-      "title": "Čo nájdete v Quarku 12/2026",
-      "summary": "Sme spôsob, akým vesmír poznáva sám seba. Keby sme boli vo vesmíre sami, bolo by to nehorázne plytvanie priestorom. Mimoriadne tvrdenia vyžadujú mimoriadne dôkazy. Možno poznáte niektoré z výrokov Carla Sagana. O tom, ako sa z rešpektovaného planetárneho astronóma stal svetoznámy popularizátor vedy, ktorého odkaz pretrváva aj tridsať rokov po jeho predčasnom odchode, sa dočítate v hlavnej téme decembrového čísla magazínu Quark",
+      "title": "Slovenské talenty medzi svetovou špičkou: 51 medailí, historické zlato z matematiky aj prvé medaily v umelej inteligencii",
+      "summary": "Minister školstva Tomáš Drucker ocenil 44 úspešných reprezentantov z 19 slovenských škôl. V konkurencii najlepších mladých talentov sveta získali slovenskí žiaci 51 medailí na 16 medzinárodných olympiádach a súťažiach.",
       "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/ine/co-najdete-v-quarku-12-2026/",
-      "date": "2026-12-01T04:55:28+00:00",
+      "url": "https://vedanadosah.cvtisr.sk/ine/slovenske-talenty-medzi-svetovou-spickou-51-medaili-historicke-zlato-z-matematiky-aj-prve-medaily-v-umelej-inteligencii/",
+      "date": "2026-12-03T13:55:00+00:00",
       "type": "rss",
       "image": "",
       "topic": "Veda",
@@ -478,8 +478,28 @@
       "read_minutes_excerpt": 1,
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
-        "excerpt_highlight": "Sme spôsob, akým vesmír poznáva sám seba.",
+        "excerpt_highlight": "Minister školstva Tomáš Drucker ocenil 44 úspešných reprezentantov z 19 slovenských škôl.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
+      "id": "https://vedanadosah.cvtisr.sk/priroda/biologia/synestezia-fascinujuci-svet-v-ktorom-cisla-hyria-farbami-a-hudba-vytvara-obrazy-ako-nas-mozog-prepaja-zmysly/",
+      "tag": "Veda",
+      "title": "Synestézia: fascinujúci svet, v ktorom čísla hýria farbami a hudba vytvára obrazy. Ako náš mozog prepája zmysly?",
+      "summary": "Synestézia fascinuje neurovedcov už desaťročia a najnovšie výskumy ukazujú, že jej prejavy možno skúmať dokonca aj prostredníctvom zmien vo veľkosti zreníc.",
+      "source": "Veda na dosah",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/biologia/synestezia-fascinujuci-svet-v-ktorom-cisla-hyria-farbami-a-hudba-vytvara-obrazy-ako-nas-mozog-prepaja-zmysly/",
+      "date": "2026-12-03T11:55:43+00:00",
+      "type": "rss",
+      "image": "",
+      "topic": "Hudba",
+      "relevance": 59,
+      "read_minutes_excerpt": 1,
+      "why_read": "Ponúka kontext k hudobníkom, tvorbe alebo hudobnej kultúre.",
+      "learning": {
+        "excerpt_highlight": "Synestézia fascinuje neurovedcov už desaťročia a najnovšie výskumy ukazujú, že jej prejavy možno skúmať dokonca aj prostredníctvom zmien vo veľkosti zreníc.",
+        "question": "Ako tento príbeh súvisí s tvorbou alebo dobovým kontextom hudobníka?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
     }
