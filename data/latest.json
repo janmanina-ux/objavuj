@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:00:24+00:00",
+  "updated": "2026-12-05T14:26:31+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
@@ -133,6 +133,26 @@
       }
     },
     {
+      "id": "https://www.asb.sk/architektura/bratislava-odhalila-buducu-podobu-mestskeho-archivu",
+      "tag": "Urbanizmus",
+      "title": "Bratislava odhalila budúcu podobu mestského archívu. Bývalú škôlku v Petržalke čaká rozsiahla premena",
+      "summary": "Vzácne historické dokumenty, ktoré mapujú stáročia dejín Bratislavy, by sa v budúcnosti mohli dočkať adekvátnych priestorov. Hlavné mesto predstavilo architektonickú štúdiu, ktorá spája rekonštrukciu existujúceho objektu s výstavbou moderného depozitára a otvorením časti areálu verejnosti.",
+      "source": "ASB",
+      "url": "https://www.asb.sk/architektura/bratislava-odhalila-buducu-podobu-mestskeho-archivu",
+      "date": "2026-12-04T07:53:31+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/12/archiv-840x560.jpg",
+      "topic": "Urbanizmus",
+      "relevance": 89,
+      "read_minutes_excerpt": 1,
+      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
+      "learning": {
+        "excerpt_highlight": "Vzácne historické dokumenty, ktoré mapujú stáročia dejín Bratislavy, by sa v budúcnosti mohli dočkať adekvátnych priestorov.",
+        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
       "id": "https://www.asb.sk/stavebnictvo/inzinierske-stavby/poloniny-trail-moderna-cyklisticka-infrastruktura-ako-impulz-pre-rozvoj-regionu",
       "tag": "Urbanizmus",
       "title": "Poloniny Trail: moderná cyklistická infraštruktúra ako impulz pre rozvoj regiónu",
@@ -188,26 +208,6 @@
       "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
       "learning": {
         "excerpt_highlight": "Profesor Matej Škorvánek získal ocenenie za významný prínos v oblasti výskumu Parkinsonovej choroby a zriedkavých neurogenetických ochorení.",
-        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://www.asb.sk/architektura/trencin-spristupnil-unikatny-fiesta-most",
-      "tag": "Urbanizmus",
-      "title": "Namiesto koľajníc ulica. Trenčín sprístupnil unikátny Fiesta most",
-      "summary": "Trenčín má nový verejný priestor nad Váhom. Bývalý železničný most, ktorým viac ako 130 rokov prechádzali vlaky, sa zmenil na Fiesta most – pešiu zelenú ulicu s cyklotrasou medzi oboma brehmi rieky. Pôvodnú oceľovú konštrukciu doplnili miesta na stretnutia, oddych a kultúru. Túto novú dominantu mesto začalo postupne sprístupňovať v piatok 13. novembra 2026 o 15.00 h.",
-      "source": "ASB",
-      "url": "https://www.asb.sk/architektura/trencin-spristupnil-unikatny-fiesta-most",
-      "date": "2026-11-13T14:00:54+00:00",
-      "type": "rss",
-      "image": "https://www.asb.sk/wp-content/uploads/2026/11/most-fiesta-2-1-840x560.jpg",
-      "topic": "Urbanizmus",
-      "relevance": 89,
-      "read_minutes_excerpt": 1,
-      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
-      "learning": {
-        "excerpt_highlight": "Trenčín má nový verejný priestor nad Váhom.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
