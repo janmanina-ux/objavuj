@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T14:28:37+00:00",
+  "updated": "2026-12-07T17:07:59+00:00",
   "articles": [
+    {
+      "id": "https://www.asb.sk/architektura/urbanizmus/nevludne-namestie-pri-oc-tip-top-v-kosiciach-moze-zmenit-svoju-tvar",
+      "tag": "Urbanizmus",
+      "title": "Nevľúdne námestie pri OC Tip Top v Košiciach môže zmeniť svoju tvár. Asfalt nahradia zeleňou a vodnými prvkami",
+      "summary": "Verejný priestor neďaleko ulice Československej armády už roky zápasí so zlým stavom a chýbajúcou priestorovou koncepciou. Štúdiu jeho obnovy vypracoval pre mestskú časť ateliér Atrium architekti. Cieľom návrhu je premeniť dnes prevažne tranzitný priestor na plnohodnotné miesto na oddych a stretávanie sa obyvateľov.",
+      "source": "ASB",
+      "url": "https://www.asb.sk/architektura/urbanizmus/nevludne-namestie-pri-oc-tip-top-v-kosiciach-moze-zmenit-svoju-tvar",
+      "date": "2026-12-07T08:20:15+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/12/Screenshot-2026-12-04-095011_11zon-840x560.png",
+      "topic": "Urbanizmus",
+      "relevance": 100,
+      "read_minutes_excerpt": 1,
+      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
+      "learning": {
+        "excerpt_highlight": "Verejný priestor neďaleko ulice Československej armády už roky zápasí so zlým stavom a chýbajúcou priestorovou koncepciou.",
+        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
     {
       "id": "https://www.asb.sk/architektura/tomas-boros-verejnemu-priestoru-velmi-prospieva-kvalitna-architektura",
       "tag": "Urbanizmus",
@@ -188,26 +208,6 @@
       "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
       "learning": {
         "excerpt_highlight": "Developer tejto rastúcej novej štvrti v Trnave, spoločnosť UNITED Real Estate, si zakladá na tom, že rezidenti mali občiansku vybavenosť v susedstve, povedal v podcaste Na betón jej výkonný riaditeľ Karol Šebo.",
-        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://vedanadosah.cvtisr.sk/zdravie/medicina/matej-skorvanek-bezna-prechadzka-po-ulici-nie-je-dostatocne-intenzivnym-pohybom-ovplyvnujucim-rozvoj-parkinsonovej-choroby/",
-      "tag": "Veda",
-      "title": "Matej Škorvánek: Bežná prechádzka po ulici nie je dostatočne intenzívnym pohybom ovplyvňujúcim rozvoj Parkinsonovej choroby",
-      "summary": "Profesor Matej Škorvánek získal ocenenie za významný prínos v oblasti výskumu Parkinsonovej choroby a zriedkavých neurogenetických ochorení.",
-      "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/zdravie/medicina/matej-skorvanek-bezna-prechadzka-po-ulici-nie-je-dostatocne-intenzivnym-pohybom-ovplyvnujucim-rozvoj-parkinsonovej-choroby/",
-      "date": "2026-11-20T09:55:34+00:00",
-      "type": "rss",
-      "image": "",
-      "topic": "Urbanizmus",
-      "relevance": 89,
-      "read_minutes_excerpt": 1,
-      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
-      "learning": {
-        "excerpt_highlight": "Profesor Matej Škorvánek získal ocenenie za významný prínos v oblasti výskumu Parkinsonovej choroby a zriedkavých neurogenetických ochorení.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
