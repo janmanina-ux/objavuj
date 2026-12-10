@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:01:55+00:00",
+  "updated": "2026-12-10T20:57:15+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/urbanizmus/nevludne-namestie-pri-oc-tip-top-v-kosiciach-moze-zmenit-svoju-tvar",
@@ -324,6 +324,26 @@
       }
     },
     {
+      "id": "https://vedanadosah.cvtisr.sk/priroda/fyzika/vedci-roztahuju-diamanty-snazia-sa-ziskat-informacie-o-fyzikalnych-zmenach-vzacnych-kamenov/",
+      "tag": "Veda",
+      "title": "Vedci rozťahujú diamanty, snažia sa získať informácie o fyzikálnych zmenách vzácnych kameňov",
+      "summary": "Drobné nedokonalosti v diamantoch by sa mohli stať základom vývoja novej generácie citlivých kvantových senzorov. Výskumníci zistili, že rozťahovanie alebo stláčanie diamantu predvídateľne mení svetlo vyžarované týmito defektmi, čím ich efektívne premieňa na mikroskopické meracie prístroje.",
+      "source": "Veda na dosah",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/fyzika/vedci-roztahuju-diamanty-snazia-sa-ziskat-informacie-o-fyzikalnych-zmenach-vzacnych-kamenov/",
+      "date": "2026-12-10T04:55:21+00:00",
+      "type": "rss",
+      "image": "",
+      "topic": "Veda",
+      "relevance": 69,
+      "read_minutes_excerpt": 1,
+      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
+      "learning": {
+        "excerpt_highlight": "Drobné nedokonalosti v diamantoch by sa mohli stať základom vývoja novej generácie citlivých kvantových senzorov.",
+        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
       "id": "https://vedanadosah.cvtisr.sk/ine/slovensko-v-bruseli-presadzovalo-lepsie-podmienky-pre-inovacie-vedu-a-vesmirny-sektor/",
       "tag": "Veda",
       "title": "Slovensko v Bruseli presadzovalo lepšie podmienky pre inovácie, vedu a vesmírny sektor",
@@ -359,26 +379,6 @@
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
         "excerpt_highlight": "Návštevníkov čaká pestrý program a nevšedné zážitky – stretnutie s humanoidným robotom, robotickým psom, CirKusKus, Kúzelná fyzika a ešte oveľa viac.",
-        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://vedanadosah.cvtisr.sk/priroda/matematika/biomatematicka-iryna-zabaikina-matematika-je-v-urcitom-zmysle-tiez-umenie/",
-      "tag": "Veda",
-      "title": "Biomatematička Iryna Zabaikina: Matematika je v určitom zmysle tiež umenie",
-      "summary": "Rozhovor s laureátkou ocenenia L’Oréal – UNESCO Pre ženy vo vede na Slovensku Irynou Zabaikinou o výskume, ženách vo vede aj o tom, čo pre ňu ocenenie znamená.",
-      "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/priroda/matematika/biomatematicka-iryna-zabaikina-matematika-je-v-urcitom-zmysle-tiez-umenie/",
-      "date": "2026-11-03T11:55:56+00:00",
-      "type": "rss",
-      "image": "",
-      "topic": "Veda",
-      "relevance": 69,
-      "read_minutes_excerpt": 1,
-      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
-      "learning": {
-        "excerpt_highlight": "Rozhovor s laureátkou ocenenia L’Oréal – UNESCO Pre ženy vo vede na Slovensku Irynou Zabaikinou o výskume, ženách vo vede aj o tom, čo pre ňu ocenenie znamená.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
