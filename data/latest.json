@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:57:15+00:00",
+  "updated": "2026-12-11T22:02:04+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/urbanizmus/nevludne-namestie-pri-oc-tip-top-v-kosiciach-moze-zmenit-svoju-tvar",
@@ -420,6 +420,26 @@
       "learning": {
         "excerpt_highlight": "Nový objekt – retailové centrum s apartmánovým bývaním, parkovaním a oddychovou zónou – má vyrásť na zanedbaných pozemkoch medzi Slaneckou cestou a bývalým areálom Mlyn Košice v metropole východu.",
         "question": "Ako by tento poznatok ovplyvnil tvoje plánovanie trasy alebo výbavy?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
+      "id": "https://vedanadosah.cvtisr.sk/priroda/zivotne-prostredie/medzinarodny-den-hor-2026-co-udrziava-horske-luky-zive/",
+      "tag": "Veda",
+      "title": "Medzinárodný deň hôr 2026: Čo udržiava horské lúky živé?",
+      "summary": "Horská krajina nie je len nedotknutá divočina, ale aj výsledok stáročnej koexistencie človeka s prírodou. Výskum slovenských vedcov potvrdzuje, že citlivé hospodárenie a lokálne pôdne podmienky sú pre druhovú pestrosť trávnych porastov kľúčové.",
+      "source": "Veda na dosah",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/zivotne-prostredie/medzinarodny-den-hor-2026-co-udrziava-horske-luky-zive/",
+      "date": "2026-12-11T04:55:24+00:00",
+      "type": "rss",
+      "image": "",
+      "topic": "Hory",
+      "relevance": 61,
+      "read_minutes_excerpt": 1,
+      "why_read": "Ponúka informácie alebo inšpiráciu k horským aktivitám.",
+      "learning": {
+        "excerpt_highlight": "Horská krajina nie je len nedotknutá divočina, ale aj výsledok stáročnej koexistencie človeka s prírodou.",
+        "question": "Čo je potrebné pred výletom ešte overiť z aktuálnych podmienok?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
     },
