@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-16T01:18:04+00:00",
+  "updated": "2026-12-16T16:02:38+00:00",
   "articles": [
+    {
+      "id": "https://www.asb.sk/architektura/urbanizmus/senec-nasiel-novu-podobu-pesej-zony",
+      "tag": "Urbanizmus",
+      "title": "Senec hľadal novú podobu pešej zóny. Víťazný návrh prináša množstvo zelene",
+      "summary": "V júni tohto roka vyhlásilo mesto Senec architektonickú súťaž na revitalizáciu Lichnerovej ulice. Do súťaže sa zapojilo 14 autorských kolektívov, spomedzi ktorých odborná porota vybrala návrh ateliéru ENDORFINE. Aké zmeny by jeho realizácia priniesla do jedného z najvýznamnejších verejných priestorov mesta?",
+      "source": "ASB",
+      "url": "https://www.asb.sk/architektura/urbanizmus/senec-nasiel-novu-podobu-pesej-zony",
+      "date": "2026-12-16T08:50:27+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/12/D-49-840x560.jpg",
+      "topic": "Urbanizmus",
+      "relevance": 100,
+      "read_minutes_excerpt": 1,
+      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
+      "learning": {
+        "excerpt_highlight": "V júni tohto roka vyhlásilo mesto Senec architektonickú súťaž na revitalizáciu Lichnerovej ulice.",
+        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
     {
       "id": "https://www.asb.sk/architektura/urbanizmus/nevludne-namestie-pri-oc-tip-top-v-kosiciach-moze-zmenit-svoju-tvar",
       "tag": "Urbanizmus",
@@ -169,26 +189,6 @@
       "learning": {
         "excerpt_highlight": "Množstvo satelitov a vesmírneho odpadu na obežnej dráhe blokuje pozemným teleskopom výhľad na nočnú oblohu.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://www.asb.sk/architektura/bratislava-odhalila-buducu-podobu-mestskeho-archivu",
-      "tag": "Urbanizmus",
-      "title": "Bratislava odhalila budúcu podobu mestského archívu. Bývalú škôlku v Petržalke čaká rozsiahla premena",
-      "summary": "Vzácne historické dokumenty, ktoré mapujú stáročia dejín Bratislavy, by sa v budúcnosti mohli dočkať adekvátnych priestorov. Hlavné mesto predstavilo architektonickú štúdiu, ktorá spája rekonštrukciu existujúceho objektu s výstavbou moderného depozitára a otvorením časti areálu verejnosti.",
-      "source": "ASB",
-      "url": "https://www.asb.sk/architektura/bratislava-odhalila-buducu-podobu-mestskeho-archivu",
-      "date": "2026-12-04T07:53:31+00:00",
-      "type": "rss",
-      "image": "https://www.asb.sk/wp-content/uploads/2026/12/archiv-840x560.jpg",
-      "topic": "Urbanizmus",
-      "relevance": 89,
-      "read_minutes_excerpt": 1,
-      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
-      "learning": {
-        "excerpt_highlight": "Vzácne historické dokumenty, ktoré mapujú stáročia dejín Bratislavy, by sa v budúcnosti mohli dočkať adekvátnych priestorov.",
-        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
     },
