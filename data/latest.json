@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:24:27+00:00",
+  "updated": "2026-12-24T12:33:36+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/urbanizmus/senec-nasiel-novu-podobu-pesej-zony",
@@ -113,6 +113,26 @@
       }
     },
     {
+      "id": "https://www.asb.sk/architektura/netradicne-vianocne-trhy-v-brne",
+      "tag": "Urbanizmus",
+      "title": "Spovednica zlozvykov uprostred námestia. Netradičné vianočné trhy v Brne spájajú architektúru a medziľudské vzťahy",
+      "summary": "Námestia mnohých miest v posledných týždňoch ožili vianočnými trhmi, ktorých podoba sa rokmi výraznejšie nemení. V centre Brna sa však už druhý rok odohráva celkom iný vianočný príbeh. Netradičný architektonický koncept tu vytvára priestor na otvorené rozhovory, budovanie medziľudských vzťahov a sebareflexiu.",
+      "source": "ASB",
+      "url": "https://www.asb.sk/architektura/netradicne-vianocne-trhy-v-brne",
+      "date": "2026-12-24T10:11:06+00:00",
+      "type": "rss",
+      "image": "https://www.asb.sk/wp-content/uploads/2026/12/Untitled-Design-1-2-840x560.png",
+      "topic": "Urbanizmus",
+      "relevance": 98,
+      "read_minutes_excerpt": 1,
+      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
+      "learning": {
+        "excerpt_highlight": "Námestia mnohých miest v posledných týždňoch ožili vianočnými trhmi, ktorých podoba sa rokmi výraznejšie nemení.",
+        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
       "id": "https://www.asb.sk/architektura/at26-architects-sucasne-pravidla-verejneho-obstaravania-brzdia-vznik-kvalitnej-architektury",
       "tag": "Urbanizmus",
       "title": "AT26 architects: Súčasné pravidlá verejného obstarávania brzdia vznik kvalitnej architektúry",
@@ -148,26 +168,6 @@
       "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
       "learning": {
         "excerpt_highlight": "Svahovitý terén býva pri navrhovaní verejných priestorov často výzvou.",
-        "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://www.asb.sk/architektura/urbanizmus/od-asfaltu-spat-k-vode-v-holandskom-utrechte-nahradil-rusnu-mestsku-dialnicu-vodny-kanal-a-zeleny-park",
-      "tag": "Urbanizmus",
-      "title": "Od asfaltu späť k vode. V holandskom Utrechte nahradil rušnú mestskú diaľnicu vodný kanál a zelený park",
-      "summary": "Utrecht sa rozhodol vrátiť mestu jeho vodnú dušu. Tam, kde kedysi hučali autá na desaťprúdovej diaľnici, sa dnes znovu leskne vodná hladina historického kanála. Premena Catharijnesingelu sa stala symbolom toho, ako môže obnova mestskej krajiny spojiť históriu, ekológiu a moderný urbanizmus.",
-      "source": "ASB",
-      "url": "https://www.asb.sk/architektura/urbanizmus/od-asfaltu-spat-k-vode-v-holandskom-utrechte-nahradil-rusnu-mestsku-dialnicu-vodny-kanal-a-zeleny-park",
-      "date": "2026-10-30T12:00:55+00:00",
-      "type": "rss",
-      "image": "https://www.asb.sk/wp-content/uploads/2026/03/00okra-840x560.jpg",
-      "topic": "Urbanizmus",
-      "relevance": 98,
-      "read_minutes_excerpt": 1,
-      "why_read": "Dotýka sa navrhovania miest a verejného priestoru.",
-      "learning": {
-        "excerpt_highlight": "Utrecht sa rozhodol vrátiť mestu jeho vodnú dušu.",
         "question": "Ako by sa dal opísaný princíp uplatniť pri úprave verejného priestoru?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
