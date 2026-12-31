@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:54:36+00:00",
+  "updated": "2026-12-31T13:12:41+00:00",
   "articles": [
     {
       "id": "https://www.asb.sk/architektura/urbanizmus/senec-nasiel-novu-podobu-pesej-zony",
@@ -324,6 +324,26 @@
       }
     },
     {
+      "id": "https://vedanadosah.cvtisr.sk/priroda/zem/vzacny-prelet-medzinarodnej-vesmirnej-stanice-odhalil-necakane-farby-mesiaca/",
+      "tag": "Veda",
+      "title": "Vzácny prelet Medzinárodnej vesmírnej stanice odhalil nečakané farby Mesiaca",
+      "summary": "Na zachytenie vzácneho astronomického úkazu mal astrofotograf Petr Horálek iba šesť desatín sekundy. Pôsobivá snímka vznikla na Slovensku na poli neďaleko Muránskej Lehoty.",
+      "source": "Veda na dosah",
+      "url": "https://vedanadosah.cvtisr.sk/priroda/zem/vzacny-prelet-medzinarodnej-vesmirnej-stanice-odhalil-necakane-farby-mesiaca/",
+      "date": "2026-12-31T09:55:07+00:00",
+      "type": "rss",
+      "image": "",
+      "topic": "Veda",
+      "relevance": 69,
+      "read_minutes_excerpt": 1,
+      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
+      "learning": {
+        "excerpt_highlight": "Na zachytenie vzácneho astronomického úkazu mal astrofotograf Petr Horálek iba šesť desatín sekundy.",
+        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
+        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
+      }
+    },
+    {
       "id": "https://vedanadosah.cvtisr.sk/priroda/matematika/vedci-odhalili-prekvapivy-dovod-preco-maju-niektore-deti-problemy-s-matematikou/",
       "tag": "Veda",
       "title": "Vedci odhalili prekvapivý dôvod, prečo majú niektoré deti problémy s matematikou",
@@ -359,26 +379,6 @@
       "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
       "learning": {
         "excerpt_highlight": "Drobné nedokonalosti v diamantoch by sa mohli stať základom vývoja novej generácie citlivých kvantových senzorov.",
-        "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
-        "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
-      }
-    },
-    {
-      "id": "https://vedanadosah.cvtisr.sk/ine/slovensko-v-bruseli-presadzovalo-lepsie-podmienky-pre-inovacie-vedu-a-vesmirny-sektor/",
-      "tag": "Veda",
-      "title": "Slovensko v Bruseli presadzovalo lepšie podmienky pre inovácie, vedu a vesmírny sektor",
-      "summary": "Lepšie podmienky pre inovatívne firmy, dostupnejší európsky výskum aj pre menšie krajiny a konkurencieschopný vesmírny sektor. To boli hlavné priority Slovenska na zasadnutí Rady ministrov EÚ pre konkurencieschopnosť v Bruseli. Slovenskú republiku na rokovaniach venovaných výskumu a vesmíru zastupoval štátny tajomník ministerstva školstva Ján Hrinko.",
-      "source": "Veda na dosah",
-      "url": "https://vedanadosah.cvtisr.sk/ine/slovensko-v-bruseli-presadzovalo-lepsie-podmienky-pre-inovacie-vedu-a-vesmirny-sektor/",
-      "date": "2026-12-08T09:55:55+00:00",
-      "type": "rss",
-      "image": "",
-      "topic": "Veda",
-      "relevance": 69,
-      "read_minutes_excerpt": 1,
-      "why_read": "Pomáha rozšíriť rozhľad v prírodných vedách.",
-      "learning": {
-        "excerpt_highlight": "Lepšie podmienky pre inovatívne firmy, dostupnejší európsky výskum aj pre menšie krajiny a konkurencieschopný vesmírny sektor.",
         "question": "Aký dôkaz alebo meranie podporuje hlavné tvrdenie článku?",
         "scope": "Tvrdenie prevzaté iba z RSS úryvku; úplný článok nebol analyzovaný."
       }
